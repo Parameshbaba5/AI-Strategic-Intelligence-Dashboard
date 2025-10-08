@@ -211,7 +211,7 @@ import requests
 
 st.subheader("📢 Smart Slack Alerts")
 
-webhook_url = "https://hooks.slack.com/services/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"
+webhook_url = "https://hooks.slack.com/services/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"
 
 if not webhook_url or "REPLACE_WITH" in webhook_url:
     st.warning("⚠️ Slack Webhook URL not configured. Please update it in the code.")
